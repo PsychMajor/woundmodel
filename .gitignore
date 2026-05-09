@@ -43,6 +43,7 @@ htmlcov/
 .ipynb_checkpoints
 
 # envs
+.venv/
 venv/
 venv311/
 ENV/
